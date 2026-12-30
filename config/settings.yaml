@@ -1,0 +1,232 @@
+# 香港嬰兒大碼 (L 碼) 貼身紙尿片格價追蹤設定檔
+project_name: hk-diaper-tracker
+timezone: Asia/Hong_Kong
+
+# 目標碼數與類型（日後可一鍵加入 "XL" 或將 include_pants 設為 true）
+target_sizes:
+  - L
+include_pants: false
+
+# 預設目標心理價位（HKD / 片）
+target_unit_prices_hkd:
+  default_tape: 2.00
+  default_pants: 2.50
+  overrides:
+    moony_natural_tape_L: 2.75
+    pampers_luxury_tape_L: 2.75
+
+# 異常數值攔截門檻
+anomaly_bounds:
+  min_single_pack_pieces: 15
+  max_total_pieces: 400
+  min_unit_price: 0.50
+  max_unit_price: 10.00
+
+# 嬰兒紙尿片品牌白名單（Canonical Brands & Series Mapping）
+brands:
+  pampers:
+    display_name: "Pampers / 幫寶適"
+    aliases:
+      - "pampers"
+      - "幫寶適"
+      - "帮宝适"
+    default_series: "ichiban"
+    series:
+      luxury:
+        display_name: "奢寵舒適"
+        keywords: ["奢寵", "奢宠", "luxury", "黑金幫", "黑金"]
+      fresh:
+        display_name: "清新幫"
+        keywords: ["清新幫", "清新", "fresh", "白幫"]
+      ichiban:
+        display_name: "一級幫"
+        keywords: ["一級幫", "極上守護", "一级帮", "極上", "ichiban", "日本境內版一級幫", "透氣幫", "日本版一級幫"]
+
+  merries:
+    display_name: "Merries / 花王"
+    aliases:
+      - "merries"
+      - "花王"
+      - "妙而舒"
+      - "kao"
+    default_series: "goodskin"
+    series:
+      gold:
+        display_name: "金裝"
+        keywords: ["金裝", "金装", "gold"]
+      jp_domestic:
+        display_name: "日版內銷"
+        keywords: ["日版", "內銷", "境内", "境內", "日本版", "日本製造"]
+      goodskin:
+        display_name: "瞬爽透氣"
+        keywords: ["瞬爽", "透氣", "good skin", "goodskin", "first premium", "紙尿片", "紙尿褲"]
+
+  moony:
+    display_name: "Moony / 尤妮佳"
+    aliases:
+      - "moony"
+      - "unicharm"
+      - "尤妮佳"
+    default_series: "airfit"
+    series:
+      natural:
+        display_name: "Natural 有機棉"
+        keywords: ["natural", "有機棉", "有机棉", "無添加", "無香料"]
+      airfit:
+        display_name: "超透氣 Air Fit"
+        keywords: ["超透氣", "air fit", "airfit", "透氣"]
+
+  huggies:
+    display_name: "Huggies / 好奇"
+    aliases:
+      - "huggies"
+      - "好奇"
+      - "金佰利"
+      - "kimberly"
+    default_series: "natural"
+    series:
+      platinum:
+        display_name: "白金級"
+        keywords: ["白金", "platinum", "皇家"]
+      dry:
+        display_name: "乾爽舒適"
+        keywords: ["乾爽", "dry", "diamond", "鑽石"]
+      natural:
+        display_name: "天然透氣"
+        keywords: ["天然", "natural", "紙尿片", "雲柔"]
+
+  goon:
+    display_name: "GOO.N / 大王"
+    aliases:
+      - "goo.n"
+      - "goon"
+      - "大王"
+      - "elleair"
+    default_series: "sensitive"
+    series:
+      feather:
+        display_name: "光羽"
+        keywords: ["光羽", "feather", "天使", "plus"]
+      marshmallow:
+        display_name: "棉花糖"
+        keywords: ["棉花糖", "marshmallow", "綿花糖"]
+      anti_leak:
+        display_name: "極緻防漏"
+        keywords: ["極緻防漏", "極致防漏", "防漏", "anti-leak"]
+      sensitive:
+        display_name: "敏感肌 / 柔觸肌"
+        keywords: ["敏感肌", "柔觸肌", "敏感", "sensitive", "素肌", "肌舒適"]
+
+  nepia:
+    display_name: "Nepia / 妮飄"
+    aliases:
+      - "nepia"
+      - "妮飄"
+      - "王子"
+    default_series: "baby"
+    series:
+      whito:
+        display_name: "Whito"
+        keywords: ["whito", "12小時"]
+      genki:
+        display_name: "Genki"
+        keywords: ["genki", "元氣"]
+      baby:
+        display_name: "嬰兒紙尿片"
+        keywords: ["嬰兒", "紙尿片", "baby"]
+
+# 嚴格防污染黑名單（Mandatory Exclusions）
+exclusions:
+  adult:
+    - "成人"
+    - "包大人"
+    - "Dr.P"
+    - "安心寶"
+    - "德寶"
+    - "DISPO"
+    - "加零一"
+    - "ONE PLUS"
+    - "添寧"
+    - "TENA"
+    - "安加適"
+    - "安爾康"
+    - "白十字"
+    - "殿安心"
+    - "Topvalu 成人"
+    - "腰圍"
+    - "失禁"
+    - "長者"
+    - "護墊"
+    - "护垫"
+    - "尿滲"
+    - "夜用成人"
+    - "一定妥"
+    - "倍樂"
+    - "護身寶"
+    - "成人紙尿片"
+    - "成人紙尿褲"
+    - "成人纸尿片"
+    - "成人纸尿裤"
+    - "成人護墊"
+  pants:
+    - "拉拉褲"
+    - "拉拉裤"
+    - "學習褲"
+    - "学习裤"
+    - "學行褲"
+    - "学行裤"
+    - "成長褲"
+    - "成长裤"
+    - "紙尿褲"
+    - "纸尿裤"
+    - "褲型"
+    - "裤型"
+    - "好眠褲"
+    - "好眠裤"
+    - "安睡褲"
+    - "安睡裤"
+    - "晚安褲"
+    - "晚安裤"
+    - "夜用褲"
+    - "夜用裤"
+    - "輕鬆穿"
+    - "轻松穿"
+    - "Pants"
+    - "Pull-Up"
+    - "Pull Up"
+  swim:
+    - "游泳"
+    - "泳褲"
+    - "泳裤"
+    - "Swim"
+  misc:
+    - "濕紙巾"
+    - "湿纸巾"
+    - "濕巾"
+    - "湿巾"
+    - "護臀膏"
+    - "护臀膏"
+    - "垃圾袋"
+    - "隔尿墊"
+    - "隔尿垫"
+    - "產婦"
+    - "清潔棉"
+    - "奶瓶"
+    - "奶咀"
+    - "沐浴"
+    - "洗衣液"
+    - "柔順劑"
+    - "爽身粉"
+    - "圍兜"
+    - "口水肩"
+
+# 香港連鎖官方行貨預設商戶（未標明水貨時預設為 hk_official）
+official_hk_merchants:
+  - parknshop
+  - wellcome
+  - marketplace
+  - watsons
+  - mannings
+  - aeon
+  - eugenebaby
+  - dchfood

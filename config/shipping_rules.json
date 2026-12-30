@@ -1,0 +1,108 @@
+{
+  "hktvmall": {
+    "display_name": "HKTVmall",
+    "delivery_threshold": 288,
+    "delivery_fee": 40,
+    "pickup_threshold": 0,
+    "pickup_fee": 0,
+    "tiers": {
+      "o2o": 0,
+      "standard": 288,
+      "vip": 188,
+      "gold_vip": 88,
+      "diamond_vip": 1
+    },
+    "supports_delivery_mode_split": true,
+    "note": "O2O門市及自取點$0免運；普通滿$288／VIP滿$188／Gold VIP滿$88／Diamond VIP滿$1免運（未滿$40）；商戶派送與HKTVmall派送分開計算"
+  },
+  "parknshop": {
+    "display_name": "百佳 PNS",
+    "delivery_threshold": 399,
+    "delivery_fee": 50,
+    "pickup_threshold": 100,
+    "pickup_fee": 0,
+    "note": "送貨滿$399免運（未滿$50）；網購店取滿$100免運"
+  },
+  "wellcome": {
+    "display_name": "惠康 Wellcome",
+    "delivery_threshold": 500,
+    "delivery_fee": 50,
+    "pickup_threshold": 50,
+    "pickup_fee": 0,
+    "note": "送貨滿$500免運（未滿$50）；門市取貨滿$50免運"
+  },
+  "marketplace": {
+    "display_name": "Market Place",
+    "delivery_threshold": 500,
+    "delivery_fee": 50,
+    "pickup_threshold": 50,
+    "pickup_fee": 0,
+    "note": "送貨滿$500免運（未滿$50）；門市取貨滿$50免運"
+  },
+  "watsons": {
+    "display_name": "屈臣氏 Watsons",
+    "delivery_threshold": 399,
+    "delivery_fee": 45,
+    "pickup_point_threshold": 250,
+    "pickup_threshold": 50,
+    "pickup_fee": 0,
+    "note": "送貨滿$399免運（未滿$45）；自取點／順豐櫃滿$250免運；門市自取滿$50免運"
+  },
+  "mannings": {
+    "display_name": "萬寧 Mannings",
+    "delivery_threshold": 399,
+    "delivery_fee": 45,
+    "pickup_threshold": 50,
+    "pickup_fee": 0,
+    "note": "送貨淨額滿$399免運（未滿$45）；網購店取滿$50免運"
+  },
+  "lungfung": {
+    "display_name": "龍豐 Mall",
+    "delivery_threshold": 600,
+    "delivery_fee": 60,
+    "pickup_threshold": null,
+    "pickup_fee": null,
+    "note": "送貨滿$600免運（未滿$60）"
+  },
+  "savingstore": {
+    "display_name": "Saving Store",
+    "delivery_threshold": 500,
+    "delivery_fee": 50,
+    "pickup_threshold": null,
+    "pickup_fee": null,
+    "note": "折實滿$500免運（未滿$50）"
+  },
+  "eugenebaby": {
+    "display_name": "荷花網店 Eugene Baby",
+    "delivery_threshold": 600,
+    "delivery_fee": 80,
+    "pickup_threshold": null,
+    "pickup_fee": null,
+    "note": "平日滿$600免運（未滿$80；BB展檔期門檻可達$2,000）"
+  },
+  "aeon": {
+    "display_name": "AEON",
+    "delivery_threshold": 800,
+    "member_delivery_threshold": 550,
+    "delivery_fee": 70,
+    "pickup_threshold": null,
+    "pickup_fee": null,
+    "note": "付費會員滿$550／非會員滿$800免運（未滿$70，不設門市自取）"
+  },
+  "dchfood": {
+    "display_name": "大昌食品",
+    "delivery_threshold": 500,
+    "delivery_fee": 50,
+    "pickup_threshold": 0,
+    "pickup_fee": 0,
+    "note": "送貨滿$500免運（未滿$50）；門市參考消委會數據"
+  },
+  "price_hk": {
+    "display_name": "Price.com.hk",
+    "delivery_threshold": null,
+    "delivery_fee": null,
+    "pickup_threshold": 0,
+    "pickup_fee": 0,
+    "note": "門市自取／視商戶運費"
+  }
+}

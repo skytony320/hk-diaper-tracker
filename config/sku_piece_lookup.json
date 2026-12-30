@@ -1,0 +1,31 @@
+{
+  "_comment": "香港常見嬰兒 L 碼貼身紙尿片每包標準片數補償表（當標題只寫原箱4包但缺單包片數時查表補全）",
+  "by_canonical_id": {
+    "moony_natural_tape_L": 38,
+    "moony_airfit_tape_L": 54,
+    "merries_goodskin_tape_L": 48,
+    "merries_jp_domestic_tape_L": 54,
+    "merries_gold_tape_L": 48,
+    "pampers_ichiban_tape_L": 44,
+    "pampers_fresh_tape_L": 46,
+    "pampers_luxury_tape_L": 32,
+    "huggies_natural_tape_L": 40,
+    "huggies_platinum_tape_L": 44,
+    "huggies_dry_tape_L": 44,
+    "goon_anti_leak_tape_L": 44,
+    "goon_feather_tape_L": 44,
+    "goon_marshmallow_tape_L": 44,
+    "goon_sensitive_tape_L": 44,
+    "nepia_baby_tape_L": 54,
+    "nepia_whito_tape_L": 44,
+    "nepia_genki_tape_L": 44
+  },
+  "by_brand_fallback_L": {
+    "moony": 54,
+    "merries": 48,
+    "pampers": 44,
+    "huggies": 40,
+    "goon": 44,
+    "nepia": 54
+  }
+}

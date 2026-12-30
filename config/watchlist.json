@@ -1,0 +1,28 @@
+{
+  "_comment": "Tier 2 Price.com.hk 與 Tier 3 HKTVmall / 連鎖店原箱精準追蹤清單（禁止全站盲掃）",
+  "price_hk": {
+    "category_url": "https://www.price.com.hk/category.php?c=100188",
+    "keywords": [
+      "Pampers 一級幫 L 紙尿片",
+      "Merries 花王 紙尿片 L",
+      "Natural Moony L 紙尿片",
+      "Huggies 天然紙尿片 L",
+      "GOO.N 大王 紙尿片 L"
+    ],
+    "product_urls": []
+  },
+  "hktvmall": {
+    "keywords": [
+      "幫寶適 一級幫 原箱 大碼",
+      "花王 紙尿片 原箱 大碼",
+      "Moony 紙尿片 原箱 大碼",
+      "好奇 天然紙尿片 原箱 大碼",
+      "大王 紙尿片 原箱 大碼"
+    ],
+    "product_urls": []
+  },
+  "chain_case_packs": {
+    "_comment": "可按需要填入百佳/惠康/屈臣氏/萬寧原箱裝 URL 作低頻定點檢查",
+    "urls": []
+  }
+}
