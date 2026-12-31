@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:55:18+08:00",
+  "generated_at": "2026-12-31T16:26:34+08:00",
   "series": {
     "goon_anti_leak_tape_L": {
       "display_name": "GOO.N / 大王 極緻防漏 (L)",
@@ -7,10 +7,16 @@
       "atl_price": 2.4318,
       "avg_7d": 2.4318,
       "avg_30d": 2.4318,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.4318,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.4318,
           "merchant_name": "Saving Store",
           "pack_type": "case"
@@ -18,7 +24,7 @@
       ]
     },
     "goon_sensitive_tape_L": {
-      "display_name": "GOO.N / 大王 敏感肌 / 柔觸肌 (L)",
+      "display_name": "goon_sensitive_tape_L",
       "target_price": 2.0,
       "atl_price": 3.7023,
       "avg_7d": 3.7023,
@@ -39,10 +45,16 @@
       "atl_price": 2.7125,
       "avg_7d": 2.7125,
       "avg_30d": 2.7125,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.7125,
+          "merchant_name": "百佳 PNS",
+          "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.7125,
           "merchant_name": "百佳 PNS",
           "pack_type": "single"
@@ -55,10 +67,16 @@
       "atl_price": 2.2604,
       "avg_7d": 2.2604,
       "avg_30d": 2.2604,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.2604,
+          "merchant_name": "惠康 Wellcome",
+          "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.2604,
           "merchant_name": "惠康 Wellcome",
           "pack_type": "single"
@@ -68,16 +86,38 @@
     "moony_airfit_tape_L": {
       "display_name": "Moony / 尤妮佳 超透氣 Air Fit (L)",
       "target_price": 2.0,
-      "atl_price": 2.7593,
-      "avg_7d": 2.7593,
-      "avg_30d": 2.7593,
-      "dod_change_pct": null,
+      "atl_price": 2.3542,
+      "avg_7d": 2.5568,
+      "avg_30d": 2.5568,
+      "dod_change_pct": -14.68,
       "points": [
         {
           "date": "2026-12-30",
           "min_unit_price": 2.7593,
           "merchant_name": "AEON",
           "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
+          "min_unit_price": 2.3542,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
+        }
+      ]
+    },
+    "moony_natural_tape_L": {
+      "display_name": "Moony / 尤妮佳 Natural 有機棉 (L)",
+      "target_price": 2.75,
+      "atl_price": 2.8947,
+      "avg_7d": 2.8947,
+      "avg_30d": 2.8947,
+      "dod_change_pct": null,
+      "points": [
+        {
+          "date": "2026-12-31",
+          "min_unit_price": 2.8947,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
         }
       ]
     },
@@ -87,10 +127,16 @@
       "atl_price": 2.7759,
       "avg_7d": 2.7759,
       "avg_30d": 2.7759,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.7759,
+          "merchant_name": "AEON",
+          "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.7759,
           "merchant_name": "AEON",
           "pack_type": "single"
@@ -103,10 +149,16 @@
       "atl_price": 2.1304,
       "avg_7d": 2.1304,
       "avg_30d": 2.1304,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.1304,
+          "merchant_name": "龍豐 Mall",
+          "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.1304,
           "merchant_name": "龍豐 Mall",
           "pack_type": "single"
@@ -119,10 +171,16 @@
       "atl_price": 2.6087,
       "avg_7d": 2.6087,
       "avg_30d": 2.6087,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 2.6087,
+          "merchant_name": "龍豐 Mall",
+          "pack_type": "single"
+        },
+        {
+          "date": "2026-12-31",
           "min_unit_price": 2.6087,
           "merchant_name": "龍豐 Mall",
           "pack_type": "single"
