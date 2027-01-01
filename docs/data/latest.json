@@ -6,11 +6,11 @@
     "lowest_merchant": "龍豐 Mall",
     "lowest_pack_type": "single",
     "deal_alert_count": 0,
-    "valid_sku_count": 31,
+    "valid_sku_count": 30,
     "review_item_count": 0,
     "canonical_model_count": 8,
-    "last_updated_hkt": "2026-12-31T16:26:34+08:00",
-    "run_date": "2026-12-31"
+    "last_updated_hkt": "2027-01-01T16:49:26+08:00",
+    "run_date": "2027-01-01"
   },
   "platform_statuses": [
     {
@@ -20,7 +20,7 @@
       "status": "success",
       "item_count": 3,
       "http_status": 200,
-      "duration_sec": 1.57,
+      "duration_sec": 1.39,
       "note": "來源：消委會開放數據"
     },
     {
@@ -30,7 +30,7 @@
       "status": "success",
       "item_count": 3,
       "http_status": 200,
-      "duration_sec": 1.57,
+      "duration_sec": 1.39,
       "note": "來源：消委會開放數據"
     },
     {
@@ -40,7 +40,7 @@
       "status": "success",
       "item_count": 3,
       "http_status": 200,
-      "duration_sec": 1.57,
+      "duration_sec": 1.39,
       "note": "來源：消委會開放數據"
     },
     {
@@ -50,7 +50,7 @@
       "status": "success",
       "item_count": 3,
       "http_status": 200,
-      "duration_sec": 1.57,
+      "duration_sec": 1.39,
       "note": "來源：消委會開放數據"
     },
     {
@@ -60,7 +60,7 @@
       "status": "success",
       "item_count": 5,
       "http_status": null,
-      "duration_sec": 20.06,
+      "duration_sec": 20.14,
       "note": "來源：消委會開放數據（AEONCITY補充：ReadTimeout: The read operation timed out）"
     },
     {
@@ -70,7 +70,7 @@
       "status": "success",
       "item_count": 4,
       "http_status": 200,
-      "duration_sec": 5.52,
+      "duration_sec": 5.64,
       "note": "來源：消委會 + 龍豐 Mall WooCommerce API"
     },
     {
@@ -80,7 +80,7 @@
       "status": "success",
       "item_count": 6,
       "http_status": 200,
-      "duration_sec": 13.03,
+      "duration_sec": 14.46,
       "note": "成功擷取 67 筆原始商品，符合L碼貼身條件 6 筆"
     },
     {
@@ -90,7 +90,7 @@
       "status": "success",
       "item_count": 2,
       "http_status": 200,
-      "duration_sec": 2.15,
+      "duration_sec": 1.75,
       "note": "成功擷取 31 筆原始商品，符合L碼貼身條件 2 筆"
     },
     {
@@ -100,18 +100,18 @@
       "status": "degraded",
       "item_count": 0,
       "http_status": 403,
-      "duration_sec": 12.15,
+      "duration_sec": 13.84,
       "note": "HTTP 403 on https://www.price.com.hk/category.php?c=100188; HTTP 403 on https://www.price.com.hk/search.php?g=A&q=Pampers%20%E4%B8%80%E7%B4%9A%E5%B9%AB%20L%20%E7%B4%99%E5%B0%BF%E7%89%87; HTTP 403 on https://www.price.com.hk/search.php?g=A&q=Merries%20%E8%8A%B1%E7%8E%8B%20%E7%B4%99%E5%B0%BF%E7%89%87%20L"
     },
     {
       "platform_key": "hktvmall",
       "display_name": "HKTVmall",
       "tier": 3,
-      "status": "success",
-      "item_count": 1,
+      "status": "degraded",
+      "item_count": 0,
       "http_status": null,
-      "duration_sec": 28.42,
-      "note": "成功擷取 25 筆原始商品，符合L碼貼身條件 1 筆"
+      "duration_sec": 20.49,
+      "note": "HKTVmall 未返回可解析結果（可能受 WAF / Cloudflare 攔截）"
     },
     {
       "platform_key": "dchfood",
@@ -120,7 +120,7 @@
       "status": "success",
       "item_count": 1,
       "http_status": 200,
-      "duration_sec": 1.57,
+      "duration_sec": 1.39,
       "note": "來源：消委會開放數據（額外收錄）"
     }
   ],
@@ -242,7 +242,7 @@
       "avg_30d": 2.4318,
       "atl_price": 2.4318,
       "dod_change_pct": 0.0,
-      "history_points": 2
+      "history_points": 3
     },
     {
       "canonical_id": "goon_sensitive_tape_L",
@@ -264,29 +264,29 @@
       "avg_30d": 2.7125,
       "atl_price": 2.7125,
       "dod_change_pct": 0.0,
-      "history_points": 2
+      "history_points": 3
     },
     {
       "canonical_id": "merries_goodskin_tape_L",
       "display_name": "Merries / 花王 瞬爽透氣 (L)",
       "target_price": 2.0,
-      "today_min": 2.2604,
-      "avg_7d": 2.2604,
-      "avg_30d": 2.2604,
+      "today_min": 2.3958,
+      "avg_7d": 2.3055,
+      "avg_30d": 2.3055,
       "atl_price": 2.2604,
-      "dod_change_pct": 0.0,
-      "history_points": 2
+      "dod_change_pct": 5.99,
+      "history_points": 3
     },
     {
       "canonical_id": "moony_airfit_tape_L",
       "display_name": "Moony / 尤妮佳 超透氣 Air Fit (L)",
       "target_price": 2.0,
       "today_min": 2.3542,
-      "avg_7d": 2.5568,
-      "avg_30d": 2.5568,
+      "avg_7d": 2.4892,
+      "avg_30d": 2.4892,
       "atl_price": 2.3542,
-      "dod_change_pct": -14.68,
-      "history_points": 2
+      "dod_change_pct": 0.0,
+      "history_points": 3
     },
     {
       "canonical_id": "moony_natural_tape_L",
@@ -296,8 +296,8 @@
       "avg_7d": 2.8947,
       "avg_30d": 2.8947,
       "atl_price": 2.8947,
-      "dod_change_pct": null,
-      "history_points": 1
+      "dod_change_pct": 0.0,
+      "history_points": 2
     },
     {
       "canonical_id": "nepia_baby_tape_L",
@@ -308,7 +308,7 @@
       "avg_30d": 2.7759,
       "atl_price": 2.7759,
       "dod_change_pct": 0.0,
-      "history_points": 2
+      "history_points": 3
     },
     {
       "canonical_id": "pampers_fresh_tape_L",
@@ -319,7 +319,7 @@
       "avg_30d": 2.1304,
       "atl_price": 2.1304,
       "dod_change_pct": 0.0,
-      "history_points": 2
+      "history_points": 3
     },
     {
       "canonical_id": "pampers_ichiban_tape_L",
@@ -330,14 +330,14 @@
       "avg_30d": 2.6087,
       "atl_price": 2.6087,
       "dod_change_pct": 0.0,
-      "history_points": 2
+      "history_points": 3
     }
   ],
   "items": [
     {
-      "id": 58,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 89,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "lungfung_mall",
       "merchant_key": "lungfung",
       "merchant_name": "龍豐 Mall",
@@ -379,97 +379,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 37,
-      "run_id": 2,
-      "run_date": "2026-12-31",
-      "source": "consumer_council",
-      "merchant_key": "wellcome",
-      "merchant_name": "惠康 Wellcome",
-      "canonical_id": "merries_goodskin_tape_L",
-      "brand_display": "Merries / 花王",
-      "series_display": "瞬爽透氣",
-      "diaper_type": "tape",
-      "size": "L",
-      "pack_type": "single",
-      "origin_type": "hk_official",
-      "raw_title": "紙尿片 (大碼) 48片",
-      "raw_price": 145.0,
-      "raw_regular_price": null,
-      "buy_qty": 2,
-      "free_qty": 0,
-      "effective_total_price": 217.0,
-      "effective_pack_price": 108.5,
-      "total_pieces": 96,
-      "pieces_per_pack": 48,
-      "piece_source": "regex_single",
-      "unit_price_pure": 2.2604,
-      "shipping_fee_applied": 50.0,
-      "unit_price_delivered": 2.7812,
-      "free_shipping_reached": false,
-      "free_shipping_gap": 283.0,
-      "shipping_note": "送貨滿$500免運（未滿$50）；門市取貨滿$50免運",
-      "delivery_mode": "standard",
-      "promo_text": "買2件$217.00",
-      "promo_note": "折實2件$217.00（均$108.50/件）",
-      "in_stock": true,
-      "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001894",
-      "needs_review": false,
-      "review_reason": "",
-      "brand_key": "merries",
-      "series_key": "goodskin",
-      "target_price": 2.0,
-      "atl_price": 2.2604,
-      "deal_code": "normal",
-      "deal_rating": "🟡 正常市價"
-    },
-    {
-      "id": 38,
-      "run_id": 2,
-      "run_date": "2026-12-31",
-      "source": "consumer_council",
-      "merchant_key": "parknshop",
-      "merchant_name": "百佳 PNS",
-      "canonical_id": "merries_goodskin_tape_L",
-      "brand_display": "Merries / 花王",
-      "series_display": "瞬爽透氣",
-      "diaper_type": "tape",
-      "size": "L",
-      "pack_type": "single",
-      "origin_type": "hk_official",
-      "raw_title": "紙尿片 (大碼) 48片",
-      "raw_price": 145.0,
-      "raw_regular_price": null,
-      "buy_qty": 2,
-      "free_qty": 0,
-      "effective_total_price": 217.0,
-      "effective_pack_price": 108.5,
-      "total_pieces": 96,
-      "pieces_per_pack": 48,
-      "piece_source": "regex_single",
-      "unit_price_pure": 2.2604,
-      "shipping_fee_applied": 50.0,
-      "unit_price_delivered": 2.7812,
-      "free_shipping_reached": false,
-      "free_shipping_gap": 182.0,
-      "shipping_note": "送貨滿$399免運（未滿$50）；網購店取滿$100免運",
-      "delivery_mode": "standard",
-      "promo_text": "買2件慳$73.00",
-      "promo_note": "買2件慳$73.00（均$108.50/件）",
-      "in_stock": true,
-      "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001894",
-      "needs_review": false,
-      "review_reason": "",
-      "brand_key": "merries",
-      "series_key": "goodskin",
-      "target_price": 2.0,
-      "atl_price": 2.2604,
-      "deal_code": "normal",
-      "deal_rating": "🟡 正常市價"
-    },
-    {
-      "id": 53,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 84,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -511,9 +423,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 42,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 73,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "lungfung",
       "merchant_name": "龍豐",
@@ -555,9 +467,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 60,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 91,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "lungfung_mall",
       "merchant_key": "lungfung",
       "merchant_name": "龍豐 Mall",
@@ -599,9 +511,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 51,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 82,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -643,9 +555,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 52,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 83,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -687,9 +599,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 59,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 90,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "lungfung_mall",
       "merchant_key": "lungfung",
       "merchant_name": "龍豐 Mall",
@@ -731,9 +643,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 32,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 63,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "parknshop",
       "merchant_name": "百佳 PNS",
@@ -775,9 +687,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 43,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 74,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "aeon",
       "merchant_name": "AEON",
@@ -819,9 +731,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 44,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 75,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "aeon",
       "merchant_name": "AEON",
@@ -863,53 +775,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 61,
-      "run_id": 2,
-      "run_date": "2026-12-31",
-      "source": "hktvmall",
-      "merchant_key": "hktvmall",
-      "merchant_name": "HKTVmall",
-      "canonical_id": "pampers_ichiban_tape_L",
-      "brand_display": "Pampers / 幫寶適",
-      "series_display": "一級幫",
-      "diaper_type": "tape",
-      "size": "L",
-      "pack_type": "case",
-      "origin_type": "hk_official",
-      "raw_title": "[原箱]尿片L一級幫 大碼156片[原裝正貨|新包裝!]",
-      "raw_price": 437.9,
-      "raw_regular_price": 479.0,
-      "buy_qty": 1,
-      "free_qty": 0,
-      "effective_total_price": 437.9,
-      "effective_pack_price": 437.9,
-      "total_pieces": 156,
-      "pieces_per_pack": 156,
-      "piece_source": "regex_single",
-      "unit_price_pure": 2.8071,
-      "shipping_fee_applied": 0.0,
-      "unit_price_delivered": 2.8071,
-      "free_shipping_reached": true,
-      "free_shipping_gap": 0.0,
-      "shipping_note": "O2O門市及自取點$0免運；普通滿$288／VIP滿$188／Gold VIP滿$88／Diamond VIP滿$1免運（未滿$40）；商戶派送與HKTVmall派送分開計算",
-      "delivery_mode": "hktvmall_delivery",
-      "promo_text": "原價$479 · 買兩件 Pampers指定[原箱]一級幫紙尿片 即享7折! 優惠期至1月1日。 · Pampers 香港官方旗艦店",
-      "promo_note": "原價$479 · 買兩件 Pampers指定[原箱]一級幫紙尿片 即享7折! 優惠期至1月1日。 · Pampers 香港官方旗艦店",
-      "in_stock": true,
-      "url": "https://www.hktvmall.commain/Pampers-Hong-Kong-official-store/s/H1069001/%E6%AF%8D%E5%AC%B0%E8%82%B2%E5%85%92/%E6%AF%8D%E5%AC%B0%E8%82%B2%E5%85%92/%E5%B0%BF%E7%89%87-%E5%AD%B8%E7%BF%92%E8%A4%B2/%E7%B4%99%E5%B0%BF%E7%89%87/%E5%A4%A7%E7%A2%BC/%E5%8E%9F%E7%AE%B1%E5%B0%BF%E7%89%87L%E4%B8%80%E7%B4%9A%E5%B9%AB-%E5%A4%A7%E7%A2%BC156%E7%89%87%E5%8E%9F%E8%A3%9D%E6%AD%A3%E8%B2%A8%E6%96%B0%E5%8C%85%E8%A3%9D/p/H0888001_S_P10168079",
-      "needs_review": false,
-      "review_reason": "",
-      "brand_key": "pampers",
-      "series_key": "ichiban",
-      "target_price": 2.0,
-      "atl_price": 2.6087,
-      "deal_code": "expensive",
-      "deal_rating": "🔴 偏貴／正價"
-    },
-    {
-      "id": 55,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 86,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -951,9 +819,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 36,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 67,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "dchfood",
       "merchant_name": "大昌食品",
@@ -995,9 +863,97 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 39,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 68,
+      "run_id": 3,
+      "run_date": "2027-01-01",
+      "source": "consumer_council",
+      "merchant_key": "wellcome",
+      "merchant_name": "惠康 Wellcome",
+      "canonical_id": "merries_goodskin_tape_L",
+      "brand_display": "Merries / 花王",
+      "series_display": "瞬爽透氣",
+      "diaper_type": "tape",
+      "size": "L",
+      "pack_type": "single",
+      "origin_type": "hk_official",
+      "raw_title": "紙尿片 (大碼) 48片",
+      "raw_price": 145.0,
+      "raw_regular_price": null,
+      "buy_qty": 1,
+      "free_qty": 0,
+      "effective_total_price": 145.0,
+      "effective_pack_price": 145.0,
+      "total_pieces": 48,
+      "pieces_per_pack": 48,
+      "piece_source": "regex_single",
+      "unit_price_pure": 3.0208,
+      "shipping_fee_applied": 50.0,
+      "unit_price_delivered": 4.0625,
+      "free_shipping_reached": false,
+      "free_shipping_gap": 355.0,
+      "shipping_note": "送貨滿$500免運（未滿$50）；門市取貨滿$50免運",
+      "delivery_mode": "standard",
+      "promo_text": "",
+      "promo_note": "",
+      "in_stock": true,
+      "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001894",
+      "needs_review": false,
+      "review_reason": "",
+      "brand_key": "merries",
+      "series_key": "goodskin",
+      "target_price": 2.0,
+      "atl_price": 2.2604,
+      "deal_code": "expensive",
+      "deal_rating": "🔴 偏貴／正價"
+    },
+    {
+      "id": 69,
+      "run_id": 3,
+      "run_date": "2027-01-01",
+      "source": "consumer_council",
+      "merchant_key": "parknshop",
+      "merchant_name": "百佳 PNS",
+      "canonical_id": "merries_goodskin_tape_L",
+      "brand_display": "Merries / 花王",
+      "series_display": "瞬爽透氣",
+      "diaper_type": "tape",
+      "size": "L",
+      "pack_type": "single",
+      "origin_type": "hk_official",
+      "raw_title": "紙尿片 (大碼) 48片",
+      "raw_price": 145.0,
+      "raw_regular_price": null,
+      "buy_qty": 1,
+      "free_qty": 0,
+      "effective_total_price": 145.0,
+      "effective_pack_price": 145.0,
+      "total_pieces": 48,
+      "pieces_per_pack": 48,
+      "piece_source": "regex_single",
+      "unit_price_pure": 3.0208,
+      "shipping_fee_applied": 50.0,
+      "unit_price_delivered": 4.0625,
+      "free_shipping_reached": false,
+      "free_shipping_gap": 254.0,
+      "shipping_note": "送貨滿$399免運（未滿$50）；網購店取滿$100免運",
+      "delivery_mode": "standard",
+      "promo_text": "",
+      "promo_note": "",
+      "in_stock": true,
+      "url": "https://online-price-watch.consumer.org.hk/opw/product/P000001894",
+      "needs_review": false,
+      "review_reason": "",
+      "brand_key": "merries",
+      "series_key": "goodskin",
+      "target_price": 2.0,
+      "atl_price": 2.2604,
+      "deal_code": "expensive",
+      "deal_rating": "🔴 偏貴／正價"
+    },
+    {
+      "id": 70,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "watsons",
       "merchant_name": "屈臣氏 Watsons",
@@ -1039,9 +995,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 40,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 71,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "mannings",
       "merchant_name": "萬寧 Mannings",
@@ -1083,9 +1039,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 41,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 72,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "aeon",
       "merchant_name": "AEON",
@@ -1127,9 +1083,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 31,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 62,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "wellcome",
       "merchant_name": "惠康 Wellcome",
@@ -1171,9 +1127,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 33,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 64,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "watsons",
       "merchant_name": "屈臣氏 Watsons",
@@ -1215,9 +1171,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 34,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 65,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "mannings",
       "merchant_name": "萬寧 Mannings",
@@ -1259,9 +1215,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 35,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 66,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "aeon",
       "merchant_name": "AEON",
@@ -1303,9 +1259,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 54,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 85,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -1347,9 +1303,9 @@
       "deal_rating": "🟡 正常市價"
     },
     {
-      "id": 50,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 81,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "savingstore",
       "merchant_key": "savingstore",
       "merchant_name": "Saving Store",
@@ -1391,9 +1347,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 45,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 76,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "wellcome",
       "merchant_name": "惠康 Wellcome",
@@ -1435,9 +1391,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 46,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 77,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "parknshop",
       "merchant_name": "百佳 PNS",
@@ -1479,9 +1435,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 47,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 78,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "watsons",
       "merchant_name": "屈臣氏 Watsons",
@@ -1523,9 +1479,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 48,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 79,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "mannings",
       "merchant_name": "萬寧 Mannings",
@@ -1567,9 +1523,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 49,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 80,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "consumer_council",
       "merchant_key": "aeon",
       "merchant_name": "AEON",
@@ -1611,9 +1567,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 56,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 87,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "eugenebaby",
       "merchant_key": "eugenebaby",
       "merchant_name": "荷花網店 Eugene Baby",
@@ -1655,9 +1611,9 @@
       "deal_rating": "🔴 偏貴／正價"
     },
     {
-      "id": 57,
-      "run_id": 2,
-      "run_date": "2026-12-31",
+      "id": 88,
+      "run_id": 3,
+      "run_date": "2027-01-01",
       "source": "eugenebaby",
       "merchant_key": "eugenebaby",
       "merchant_name": "荷花網店 Eugene Baby",
