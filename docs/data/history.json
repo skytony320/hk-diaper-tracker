@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T16:49:26+08:00",
+  "generated_at": "2027-01-02T16:13:19+08:00",
   "series": {
     "goon_anti_leak_tape_L": {
       "display_name": "GOO.N / 大王 極緻防漏 (L)",
@@ -26,19 +26,31 @@
           "min_unit_price": 2.4318,
           "merchant_name": "Saving Store",
           "pack_type": "case"
+        },
+        {
+          "date": "2027-01-02",
+          "min_unit_price": 2.4318,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
         }
       ]
     },
     "goon_sensitive_tape_L": {
-      "display_name": "goon_sensitive_tape_L",
+      "display_name": "GOO.N / 大王 敏感肌 / 柔觸肌 (L)",
       "target_price": 2.0,
       "atl_price": 3.7023,
       "avg_7d": 3.7023,
       "avg_30d": 3.7023,
-      "dod_change_pct": null,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
+          "min_unit_price": 3.7023,
+          "merchant_name": "AEON",
+          "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
           "min_unit_price": 3.7023,
           "merchant_name": "AEON",
           "pack_type": "single"
@@ -70,6 +82,12 @@
           "min_unit_price": 2.7125,
           "merchant_name": "百佳 PNS",
           "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
+          "min_unit_price": 2.7125,
+          "merchant_name": "百佳 PNS",
+          "pack_type": "single"
         }
       ]
     },
@@ -77,9 +95,9 @@
       "display_name": "Merries / 花王 瞬爽透氣 (L)",
       "target_price": 2.0,
       "atl_price": 2.2604,
-      "avg_7d": 2.3055,
-      "avg_30d": 2.3055,
-      "dod_change_pct": 5.99,
+      "avg_7d": 2.3281,
+      "avg_30d": 2.3281,
+      "dod_change_pct": 0.0,
       "points": [
         {
           "date": "2026-12-30",
@@ -98,6 +116,12 @@
           "min_unit_price": 2.3958,
           "merchant_name": "龍豐",
           "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
+          "min_unit_price": 2.3958,
+          "merchant_name": "龍豐",
+          "pack_type": "single"
         }
       ]
     },
@@ -105,8 +129,8 @@
       "display_name": "Moony / 尤妮佳 超透氣 Air Fit (L)",
       "target_price": 2.0,
       "atl_price": 2.3542,
-      "avg_7d": 2.4892,
-      "avg_30d": 2.4892,
+      "avg_7d": 2.4555,
+      "avg_30d": 2.4555,
       "dod_change_pct": 0.0,
       "points": [
         {
@@ -123,6 +147,12 @@
         },
         {
           "date": "2027-01-01",
+          "min_unit_price": 2.3542,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
+        },
+        {
+          "date": "2027-01-02",
           "min_unit_price": 2.3542,
           "merchant_name": "Saving Store",
           "pack_type": "case"
@@ -145,6 +175,12 @@
         },
         {
           "date": "2027-01-01",
+          "min_unit_price": 2.8947,
+          "merchant_name": "Saving Store",
+          "pack_type": "case"
+        },
+        {
+          "date": "2027-01-02",
           "min_unit_price": 2.8947,
           "merchant_name": "Saving Store",
           "pack_type": "case"
@@ -176,6 +212,12 @@
           "min_unit_price": 2.7759,
           "merchant_name": "AEON",
           "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
+          "min_unit_price": 2.7759,
+          "merchant_name": "AEON",
+          "pack_type": "single"
         }
       ]
     },
@@ -204,6 +246,12 @@
           "min_unit_price": 2.1304,
           "merchant_name": "龍豐 Mall",
           "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
+          "min_unit_price": 2.1304,
+          "merchant_name": "龍豐 Mall",
+          "pack_type": "single"
         }
       ]
     },
@@ -229,6 +277,12 @@
         },
         {
           "date": "2027-01-01",
+          "min_unit_price": 2.6087,
+          "merchant_name": "龍豐 Mall",
+          "pack_type": "single"
+        },
+        {
+          "date": "2027-01-02",
           "min_unit_price": 2.6087,
           "merchant_name": "龍豐 Mall",
           "pack_type": "single"
